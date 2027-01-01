@@ -53,8 +53,9 @@
     <header class="site-header">
       <span>Systems &amp; Infrastructure</span>
       <nav class="site-nav">
-        <a href="#work">Work</a>
         <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#education">Education</a>
         <a href="#skills">Skills</a>
         <a href="assets/Kushagra_Bainsla_Resume_2026.pdf" target="_blank" rel="noopener">Resume</a>
         <a href="#contact">Contact</a>
@@ -72,75 +73,27 @@
     <div class="hero-copy">
       <h1>Kushagra<br>Bainsla</h1>
       <p class="hero-line">Backend, distributed systems, and ML infrastructure.</p>
-      <p class="hero-proof">Most recently at LinkedIn. Previously owned the backend of a $2M ARR platform at Uniqode. M.S. Computer Science at San Jose State.</p>
+      <p class="hero-proof">AI infrastructure at LinkedIn. Author of a paper on exact KV-cache memory savings for LLM serving. Previously owned the backend of a $2M ARR platform at Uniqode.</p>
     </div>
   </section>
 
   <main>
 
-    <!-- Work -->
-    <section id="work" class="work">
-      <h2 class="label label-inset">Selected work</h2>
-
-      <article class="row">
-        <span class="row-num">01</span>
-        <h3 class="row-title"><a href="https://github.com/Kushagrabainsla/north" target="_blank" rel="noopener">north</a></h3>
-        <p class="row-desc">A personal AI agent that learns your judgment and gets more independence as it earns approval. It picks the right model for each step and resumes failed tasks without paying for finished work twice.</p>
-        <span class="row-arrow" aria-hidden="true">→</span>      </article>
-
-      <article class="row">
-        <span class="row-num">02</span>
-        <h3 class="row-title"><a href="https://dashboard.thesentinel.site/" target="_blank" rel="noopener">Sentinel</a></h3>
-        <p class="row-desc">Sends 200K+ emails a month for under $50. Serverless and multi-region, with retries and dead-letter handling so failed sends aren't lost. <a class="row-source" href="https://github.com/Kushagrabainsla/sentinel" target="_blank" rel="noopener">Source</a></p>
-        <span class="row-arrow" aria-hidden="true">→</span>      </article>
-
-      <article class="row">
-        <span class="row-num">03</span>
-        <h3 class="row-title"><a href="https://kushagrabainsla.github.io/hereafter/" target="_blank" rel="noopener">Hereafter</a></h3>
-        <p class="row-desc">Two to eight players, one link, no game server. If the host drops, another player's browser takes over and the match keeps going.</p>
-        <span class="row-arrow" aria-hidden="true">→</span>      </article>
-
-      <article class="row">
-        <span class="row-num">04</span>
-        <h3 class="row-title"><a href="https://chromewebstore.google.com/detail/afkfidnckdglmamjpnofcpdgfddfneji" target="_blank" rel="noopener">Socratic Tangents</a></h3>
-        <p class="row-desc">Branch off any passage of a ChatGPT or Claude reply without losing your place. No API key, no backend, no telemetry.</p>
-        <span class="row-arrow" aria-hidden="true">→</span>      </article>
-
-      <article class="row">
-        <span class="row-num">05</span>
-        <h3 class="row-title"><a href="https://pepy.tech/projects/build-flask-app" target="_blank" rel="noopener">Build-flask-app</a></h3>
-        <p class="row-desc">Generates a Flask project with WebSockets, a database and tests already set up. 42K+ downloads on PyPI.</p>
-        <span class="row-arrow" aria-hidden="true">→</span>      </article>
-
-      <div class="also">
-        <h3 class="also-label">More projects</h3>
-        <div class="also-grid">
-          <div>
-            <a href="https://devpost.com/software/curiosityai" target="_blank" rel="noopener">CuriosityAI</a>
-            <p>Team project at CalHacks 12.0: semantic research discovery in 3D. I built the backend and the code and doc generation agents.</p>
-          </div>
-          <div>
-            <a href="https://github.com/krishmula/fightflow" target="_blank" rel="noopener">FightFlow</a>
-            <p>Team project: five punch-classification models, all beaten by a pose-based LSTM. I built the ResNet-18, CNN+LSTM and pose-LSTM models and the training pipeline.</p>
-          </div>
-          <div>
-            <a href="https://github.com/Aero-inc/sentry" target="_blank" rel="noopener">Sentry</a>
-            <p>Team project: real-time threat detection on ECS Fargate. I built the stream-processing service, Terraform infrastructure and CI/CD pipelines.</p>
-          </div>
-          <div>
-            <a href="https://github.com/Kushagrabainsla/prism" target="_blank" rel="noopener">Prism</a>
-            <p>A language for declarative data deconstruction, built in Haskell.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- Experience -->
-    <section id="experience" class="block">
+    <section id="experience" class="block block-first">
       <h2 class="label">Experience</h2>
 
       <article class="entry">
         <h3>LinkedIn</h3>
+        <div>
+          <p class="entry-role">AI Infrastructure</p>
+        </div>
+        <p class="entry-date">Jan 2027 – Present</p>
+      </article>
+
+      <article class="entry entry-continued">
+        <h3 class="visually-hidden">LinkedIn</h3>
+        <div class="entry-spacer" aria-hidden="true"></div>
         <div>
           <p class="entry-role">Systems &amp; Infrastructure Engineer Intern</p>
           <p class="entry-note">Built live checkpoint-restore for ML training: moving a running job's full CPU and GPU state to another machine, so preempted jobs continue instead of starting over. CRIU, CUDA, Kubernetes.</p>
@@ -187,6 +140,125 @@
       </article>
     </section>
 
+    <!-- Work -->
+    <section id="work" class="work">
+      <h2 class="label label-inset">Selected work</h2>
+
+      <article class="row">
+        <span class="row-num">01</span>
+        <h3 class="row-title"><a href="https://github.com/Kushagrabainsla/north" target="_blank" rel="noopener">north</a></h3>
+        <p class="row-desc">A personal AI agent that learns your judgment and gets more independence as it earns approval. It picks the right model for each step and resumes failed tasks without paying for finished work twice.</p>
+        <span class="row-arrow" aria-hidden="true">→</span>      </article>
+
+      <article class="row">
+        <span class="row-num">02</span>
+        <h3 class="row-title"><a href="https://arxiv.org/abs/2611.23035" target="_blank" rel="noopener">Compact KV cache</a></h3>
+        <p class="row-desc">Stores each Gemma 4 global-attention key and value once: one 640-value row in place of 1,024. In a vLLM prototype, decode KV memory falls by 1.34–1.40× at 32K–64K tokens, with unchanged attention kernels. <a class="row-source" href="https://github.com/Kushagrabainsla/gemma4-compact-kv" target="_blank" rel="noopener">Source</a></p>
+        <span class="row-arrow" aria-hidden="true">→</span>      </article>
+
+      <article class="row">
+        <span class="row-num">03</span>
+        <h3 class="row-title"><a href="https://dashboard.thesentinel.site/" target="_blank" rel="noopener">Sentinel</a></h3>
+        <p class="row-desc">Sends 200K+ emails a month for under $50. Serverless and multi-region, with retries and dead-letter handling so failed sends aren't lost. <a class="row-source" href="https://github.com/Kushagrabainsla/sentinel" target="_blank" rel="noopener">Source</a></p>
+        <span class="row-arrow" aria-hidden="true">→</span>      </article>
+
+      <article class="row">
+        <span class="row-num">04</span>
+        <h3 class="row-title"><a href="https://colmeabhi.github.io/sparecycles/" target="_blank" rel="noopener">SpareCycles</a></h3>
+        <p class="row-desc">Volunteer computing that survives crashes and wrong answers: jobs run on spare machines, and a majority vote checks every result. Team project in Go. I built the base system, SWIM gossip failure detection and signed tasks. <a class="row-source" href="https://github.com/colmeabhi/sparecycles" target="_blank" rel="noopener">Source</a></p>
+        <span class="row-arrow" aria-hidden="true">→</span>      </article>
+
+      <article class="row">
+        <span class="row-num">05</span>
+        <h3 class="row-title"><a href="https://kushagrabainsla.github.io/hereafter/" target="_blank" rel="noopener">Hereafter</a></h3>
+        <p class="row-desc">Two to eight players, one link, no game server. If the host drops, another player's browser takes over and the match keeps going.</p>
+        <span class="row-arrow" aria-hidden="true">→</span>      </article>
+
+      <article class="row">
+        <span class="row-num">06</span>
+        <h3 class="row-title"><a href="https://chromewebstore.google.com/detail/afkfidnckdglmamjpnofcpdgfddfneji" target="_blank" rel="noopener">Socratic Tangents</a></h3>
+        <p class="row-desc">Branch off any passage of a ChatGPT or Claude reply without losing your place. No API key, no backend, no telemetry.</p>
+        <span class="row-arrow" aria-hidden="true">→</span>      </article>
+
+      <article class="row">
+        <span class="row-num">07</span>
+        <h3 class="row-title"><a href="https://pepy.tech/projects/build-flask-app" target="_blank" rel="noopener">Build-flask-app</a></h3>
+        <p class="row-desc">Generates a Flask project with WebSockets, a database and tests already set up. 42K+ downloads on PyPI.</p>
+        <span class="row-arrow" aria-hidden="true">→</span>      </article>
+
+      <div class="also">
+        <h3 class="also-label">More projects</h3>
+        <div class="also-grid">
+          <div>
+            <a href="https://github.com/YashKhairnar/Echo" target="_blank" rel="noopener">Echo</a>
+            <p>Team project: a driving policy that learns when to ask nearby cars for their intent, and which car to ask. I built the oracle-taught request policy.</p>
+          </div>
+          <div>
+            <a href="https://github.com/Kushagrabainsla/muse-spark-open" target="_blank" rel="noopener">Muse Spark kernels</a>
+            <p>CUDA and Triton kernels for the Open Kernel Challenge on H200: 1.19–1.70× faster than SGLang's kernels across four problems.</p>
+          </div>
+          <div>
+            <a href="https://devpost.com/software/curiosityai" target="_blank" rel="noopener">CuriosityAI</a>
+            <p>Team project at CalHacks 12.0: semantic research discovery in 3D. I built the backend and the code and doc generation agents.</p>
+          </div>
+          <div>
+            <a href="https://github.com/krishmula/fightflow" target="_blank" rel="noopener">FightFlow</a>
+            <p>Team project: five punch-classification models, all beaten by a pose-based LSTM. I built the ResNet-18, CNN+LSTM and pose-LSTM models and the training pipeline.</p>
+          </div>
+          <div>
+            <a href="https://github.com/Aero-inc/sentry" target="_blank" rel="noopener">Sentry</a>
+            <p>Team project: real-time threat detection on ECS Fargate. I built the stream-processing service, Terraform infrastructure and CI/CD pipelines.</p>
+          </div>
+          <div>
+            <a href="https://github.com/Kushagrabainsla/prism" target="_blank" rel="noopener">Prism</a>
+            <p>A language for declarative data deconstruction, built in Haskell.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="block block-tight">
+      <h2 class="label">Education</h2>
+
+      <article class="entry">
+        <h3>San Jose State University</h3>
+        <div>
+          <p class="entry-role">Master of Science in Computer Science · GPA 4.0 / 4.0</p>
+          <p class="entry-note">M.S. thesis research on systems for LLM inference and GPU efficiency.</p>
+          <p class="entry-note">Database Systems Principles · Distributed Systems · Cloud Computing · Advanced Parallel Processing · Machine Learning · Reinforcement Learning</p>
+          <div class="entry-sub">
+            <h4 class="entry-sub-label">Paper</h4>
+            <p class="entry-sub-title"><a href="https://arxiv.org/abs/2611.23035" target="_blank" rel="noopener">Storing the Gemma 4 K=V Cache Once: Exact Global-KV Memory Savings in a Paged Serving Engine with Unchanged Attention Kernels</a></p>
+            <p class="entry-note">Sole author. In a vLLM prototype, per-request decode KV memory falls by 1.34–1.40× at 32K–64K tokens.</p>
+            <p class="entry-links">
+              <a href="https://arxiv.org/abs/2611.23035" target="_blank" rel="noopener">arXiv:2611.23035</a>
+              <a href="https://github.com/Kushagrabainsla/gemma4-compact-kv" target="_blank" rel="noopener">Code</a>
+            </p>
+          </div>
+        </div>
+        <p class="entry-date">Aug 2025 – May 2027</p>
+      </article>
+
+      <article class="entry">
+        <h3>Kurukshetra University</h3>
+        <div>
+          <p class="entry-role">Bachelor of Technology in CS&amp;E</p>
+          <p class="entry-note">Data Structures &amp; Algorithms · Advanced Algorithms · DBMS · OOP · Computer Networks · Operating Systems</p>
+          <div class="entry-sub">
+            <h4 class="entry-sub-label">Achievements</h4>
+            <ul class="achievement-list">
+              <li>LeetCode: Top 0.12% globally, peak rating 1963 (Knight), Top 600 in India</li>
+              <li>LeetCode Biweekly 73: rank 214 of 18.5K (Top 1.1%), India rank 35</li>
+              <li>CodeKaze: rank 292 of 100K+</li>
+              <li>ScalerCodeX 2.0: Top 2.8% of 28.9K</li>
+            </ul>
+          </div>
+        </div>
+        <p class="entry-date">Aug 2018 – Jul 2022</p>
+      </article>
+    </section>
+
     <!-- Skills -->
     <section id="skills" class="block block-tight">
       <h2 class="label">Skills</h2>
@@ -205,50 +277,17 @@
         </div>
         <div>
           <h3>Distributed systems</h3>
-          <p>Event-driven architectures, message queues, backpressure, fault isolation</p>
+          <p>Event-driven architectures, message queues, backpressure, gossip membership, fault isolation</p>
         </div>
         <div>
           <h3>ML infrastructure</h3>
-          <p>Checkpoint-restore with CRIU and CUDA, LLM serving, GPU performance analysis, ONNX, vector search</p>
+          <p>LLM serving with vLLM, KV-cache layout, CUDA and Triton kernels, checkpoint-restore with CRIU, GPU performance analysis, ONNX, vector search</p>
         </div>
         <div>
           <h3>Observability</h3>
           <p>Structured logging, custom metrics, distributed tracing, Sentry, Datadog, alert design</p>
         </div>
-        <div class="skills-wide">
-          <h3>Achievements</h3>
-          <ul class="achievement-list">
-            <li>LeetCode: Top 0.12% globally, peak rating 1963 (Knight), Top 600 in India</li>
-            <li>LeetCode Biweekly 73: rank 214 of 18.5K (Top 1.1%), India rank 35</li>
-            <li>CodeKaze: rank 292 of 100K+</li>
-            <li>ScalerCodeX 2.0: Top 2.8% of 28.9K</li>
-          </ul>
-        </div>
       </div>
-    </section>
-
-    <!-- Education -->
-    <section id="education" class="block block-tight">
-      <h2 class="label">Education</h2>
-
-      <article class="entry">
-        <h3>San Jose State University</h3>
-        <div>
-          <p class="entry-role">Master of Science in Computer Science · GPA 4.0 / 4.0</p>
-          <p class="entry-note">M.S. thesis research on systems for LLM inference and GPU efficiency.</p>
-          <p class="entry-note">Database Systems Principles · Distributed Systems · Cloud Computing · Advanced Parallel Processing · Machine Learning · Reinforcement Learning</p>
-        </div>
-        <p class="entry-date">Aug 2025 – May 2027</p>
-      </article>
-
-      <article class="entry">
-        <h3>Kurukshetra University</h3>
-        <div>
-          <p class="entry-role">Bachelor of Technology in CS&amp;E</p>
-          <p class="entry-note">Data Structures &amp; Algorithms · Advanced Algorithms · DBMS · OOP · Computer Networks · Operating Systems</p>
-        </div>
-        <p class="entry-date">Aug 2018 – Jul 2022</p>
-      </article>
     </section>
 
   </main>
@@ -273,12 +312,13 @@
       <div>
         <h3>Elsewhere</h3>
         <a href="https://www.linkedin.com/in/kushagrabainsla/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://arxiv.org/abs/2611.23035" target="_blank" rel="noopener">arXiv</a>
         <a href="https://medium.com/@kushagrabainsla" target="_blank" rel="noopener">Medium</a>
         <a href="https://smartcards.pro/KUl7uX" target="_blank" rel="noopener">Digital Business Card</a>
       </div>
     </div>
 
-    <p class="copyright">&copy; 2026 Kushagra Bainsla</p>
+    <p class="copyright">&copy; 2027 Kushagra Bainsla</p>
   </footer>
 
   <script>

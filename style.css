@@ -220,7 +220,7 @@ h1 {
 
 /* Work rows */
 .work {
-    padding-top: 56px;
+    padding-top: 72px;
 }
 
 .row {
@@ -373,6 +373,10 @@ h1 {
     padding-top: 72px;
 }
 
+.block-first {
+    padding-top: 56px;
+}
+
 .entry {
     display: flex;
     flex-wrap: wrap;
@@ -420,6 +424,56 @@ h1 {
     color: var(--muted);
 }
 
+/* Paper and achievements under a degree */
+.entry-sub {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid var(--rule-soft);
+}
+
+.entry-sub-label {
+    margin-bottom: 6px;
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--muted);
+}
+
+.entry-sub-title {
+    font-weight: 500;
+}
+
+.entry-sub-title a {
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.entry-sub-title a:hover,
+.entry-links a:hover {
+    color: var(--accent);
+}
+
+.entry-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 18px;
+    margin-top: 6px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.entry-links a {
+    transition: color 0.2s ease;
+}
+
+.achievement-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    list-style: none;
+    color: var(--muted);
+}
+
 /* Skills */
 .skills {
     display: grid;
@@ -442,18 +496,6 @@ h1 {
 }
 
 .skills p {
-    color: var(--muted);
-}
-
-.skills>.skills-wide {
-    grid-column: 1 / -1;
-}
-
-.achievement-list {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr));
-    gap: 6px 40px;
-    list-style: none;
     color: var(--muted);
 }
 
